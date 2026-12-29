@@ -22,7 +22,7 @@ Constantine, Algeria · remote, GMT+1 · I work in **Arabic, French and English*
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" alt="My skills: Python, JavaScript, HTML, CSS, SQL, React, Next.js, Flutter, Streamlit, Node.js, Express, FastAPI, PostgreSQL, Inkscape, Photopea, typography, Arabic typography, UI/UX, brand identity, CrewAI, vLLM, Hugging Face, Qwen3, Gemini API, LoRA, llama.cpp, BM25, machine learning, deep learning, CNN, RNN, LSTM, PINN, AWS, Terraform, Kubernetes, Docker, Helm, Jenkins, ArgoCD, Trivy, Prometheus, Grafana, digital twin, MBSE, ARCADIA, Capella, SysML, MAPE-K, ESP32 and RFID." width="100%">
+  <img src="assets/skills-light.svg" alt="My skills: Python, JavaScript, HTML, CSS, SQL, React, Next.js, Flutter, Streamlit, Node.js, Express, FastAPI, PostgreSQL, Inkscape, Photopea, typography, Arabic typography, UI/UX, brand identity, CrewAI, vLLM, Hugging Face, Qwen3, Gemini API, LoRA, llama.cpp, RAG, BM25, machine learning, deep learning, CNN, RNN, LSTM, PINN, AWS, Terraform, Kubernetes, Docker, Helm, Jenkins, ArgoCD, Trivy, Prometheus, Grafana, digital twin, MBSE, ARCADIA, Capella, SysML, MAPE-K, ESP32 and RFID." width="100%">
 </picture>
 
 <details>
@@ -34,7 +34,7 @@ Constantine, Algeria · remote, GMT+1 · I work in **Arabic, French and English*
 | **Front end & apps** | `React` `Next.js` `Flutter` `Streamlit` |
 | **Back end & data** | `Node.js` `Express` `FastAPI` `PostgreSQL` |
 | **Machine learning** | `Machine learning` `Deep learning` `CNN` `RNN` `LSTM` `PINN` |
-| **AI & LLMs** | `CrewAI` `vLLM` `Hugging Face Transformers` `PEFT (LoRA)` `Qwen3` `llama.cpp` `Gemini API` `LLM APIs` `BM25 retrieval` |
+| **AI & LLMs** | `CrewAI` `vLLM` `Hugging Face Transformers` `PEFT (LoRA)` `Qwen3` `llama.cpp` `Gemini API` `LLM APIs` `RAG (retrieval-augmented generation)` `BM25 retrieval` |
 | **Cloud & DevOps** | `AWS` `EKS` `EC2` `RDS` `VPC` `S3` `ECR` `Lambda` `DynamoDB` `SNS` `CloudWatch` `Terraform` `Kubernetes` `Docker` `Docker Compose` `Helm` `Jenkins` `ArgoCD` `Kaniko` `Trivy` `SonarQube` `Prometheus` `Grafana` |
 | **Systems engineering** | `Digital twin` `MBSE` `ARCADIA` `Capella` `SysML` `MAPE-K` `Fog–cloud` `ESP32` `RFID` |
 | **Design** | `Art direction` `Brand identity` `Typography` `Arabic typography` `UI/UX` `Logo animation` `Inkscape` `Photopea` |

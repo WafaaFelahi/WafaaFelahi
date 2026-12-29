@@ -90,8 +90,11 @@
 <text x="738.0" y="546.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#731F7A">llama</text>
 <text x="738.0" y="604" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4D1452">llama.cpp</text>
 <rect x="802" y="498" width="84" height="84" rx="20" fill="#FBF6EE" stroke="#DDB4E0"/>
-<text x="844.0" y="547.7" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#731F7A">BM25</text>
-<text x="844.0" y="604" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4D1452">BM25</text>
+<text x="844.0" y="547.7" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#731F7A">RAG</text>
+<text x="844.0" y="604" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4D1452">RAG</text>
+<rect x="908" y="498" width="84" height="84" rx="20" fill="#FBF6EE" stroke="#DDB4E0"/>
+<text x="950.0" y="547.7" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#731F7A">BM25</text>
+<text x="950.0" y="604" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4D1452">BM25</text>
 <text x="60" y="668" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#4D1452">Machine learning &amp; deep learning</text>
 <line x1="60" y1="678" x2="100" y2="678" stroke="#C9962E" stroke-width="2"/>
 <rect x="60" y="690" width="84" height="84" rx="20" fill="#FBF6EE" stroke="#DDB4E0"/>
