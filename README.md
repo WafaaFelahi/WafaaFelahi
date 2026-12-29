@@ -22,7 +22,7 @@ Constantine, Algeria · remote, GMT+1 · I work in **Arabic, French and English*
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" alt="My skills: Python, Java, JavaScript, HTML, CSS, SQL, React, Next.js, Flutter, Streamlit, Node.js, Express, FastAPI, PostgreSQL, Inkscape, Photopea, typography, Arabic typography, UI/UX, brand identity, CrewAI, vLLM, Hugging Face, Qwen3, Gemini API, NVIDIA Nemotron, LoRA, llama.cpp, RAG, BM25, machine learning, deep learning, CNN, RNN, LSTM, PINN, AWS, Terraform, Kubernetes, Docker, Helm, Jenkins, ArgoCD, Trivy, Prometheus, Grafana, digital twin, MBSE, ARCADIA, Capella, SysML, MAPE-K, ESP32 and RFID." width="100%">
+  <img src="assets/skills-light.svg" alt="My skills: Python, Java, JavaScript, TypeScript, C, C++, Dart, HTML, CSS, SQL, React, Next.js, Flutter, Streamlit, Node.js, Express, FastAPI, PostgreSQL, Inkscape, Photopea, typography, Arabic typography, UI/UX, brand identity, CrewAI, vLLM, Hugging Face, Qwen3, Gemini API, NVIDIA Nemotron, LoRA, llama.cpp, RAG, BM25, machine learning, deep learning, CNN, RNN, LSTM, PINN, AWS, Terraform, Kubernetes, Docker, Helm, Jenkins, ArgoCD, Trivy, Prometheus, Grafana, digital twin, MBSE, ARCADIA, Capella, SysML, MAPE-K, ESP32 and RFID." width="100%">
 </picture>
 
 <details>
@@ -30,7 +30,7 @@ Constantine, Algeria · remote, GMT+1 · I work in **Arabic, French and English*
 
 | | |
 |---|---|
-| **Languages** | `Python` `Java` `JavaScript` `HTML` `CSS` `SQL` |
+| **Languages** | `Python` `Java` `JavaScript` `TypeScript` `C` `C++` `Dart` `HTML` `CSS` `SQL` |
 | **Front end & apps** | `React` `Next.js` `Flutter` `Streamlit` |
 | **Back end & data** | `Node.js` `Express` `FastAPI` `PostgreSQL` |
 | **Machine learning** | `Machine learning` `Deep learning` `CNN` `RNN` `LSTM` `PINN` |
